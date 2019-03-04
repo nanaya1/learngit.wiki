@@ -10,9 +10,9 @@
   
     * 正向代理是什么 
 
-    >    它代理的是客户端。它是一个位于客户端和原始服务器之间的服务器，为了从原始服务器取得内容，客户端向代理发送一个请求并指定原始服务器，然后代理向原始服务器转交请求并将获得的内容返回给客户端。客户端必须要进行一些特别的设置才能使用正向代理。例如浏览器翻墙访问Facebook。
+    >    它代理的是客户端。它是一个位于客户端和原始服务器之间的服务器，为了从原始服务器取得内容，客户端向代理发送一个请求并指定原始服务器，然后代理向原始服务器转交请求并将获得的内容返回给客户端。客户端必须要进行一些特别的设置才能使用正向代理。例如浏览器翻墙访问Google。
     
-    ![blockchain](https://upload-images.jianshu.io/upload_images/6152595-d78bb9a776bbe12b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+    ![blockchain](https://upload-images.jianshu.io/upload_images/6807865-2cede76e2384c39f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/349/format/webp)
     
     * nginx 配置
 
@@ -67,5 +67,20 @@
   参考blog：https://blog.csdn.net/u010039418/article/details/80011127
   ```
   
-### 负载均衡器
-*
+### 负载均衡
+* 负载均衡是什么
+  > 当一台服务器的单位时间内的访问量越大的时候，服务器的压力会越大。当一台服务器压力大得超过自身的承受能力的时候，服务器会崩溃。为了避免服务器崩溃，让用户有更好地体验，我们通常通过负载均衡的方式来分担服务器的压力。那么什么是负载均衡呢？我们通过建立很多个服务器，把这些服务器组成一个服务器集群，然后，当用户访问我们网站的时候，先访问一个中间服务器，再让这个中间服务器在服务器集群中选择一个压力较小的服务器，然后将该访问请求引入该选择的服务器。这样，用户的每次访问，都会保证服务器集群中的每个服务器的压力趋于平衡，分担了服务器压力，避免了服务器崩溃的情况。负载均衡就是采用反向代理的思想。
+
+* nginx 实现负载均衡的分配策略
+  * 轮询
+    * none(默认轮询)
+    * weight(按权重轮询)    
+  * ip_hash
+
+https://www.cnblogs.com/ftl1012/p/9570846.html
+https://www.jianshu.com/p/6215e5d24553
+https://www.jianshu.com/p/bed000e1830b
+https://blog.csdn.net/qq_2300688967/article/details/81261461
+https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/
+https://blog.csdn.net/wy757510722/article/details/75267431
+https://blog.csdn.net/liutengteng130/article/details/46724081
