@@ -199,3 +199,5 @@ Nginx在启动时会以daemon形式在后台运行，采用多进程+异步非�
 每一个Worker进程都维护一个线程（避免线程切换），处理连接和请求；注意Worker进程的个数由配置文件决定，一般和CPU个数相关（有利于进程切换），配置几个就有几个Worker进程。
 
 
+https://www.jianshu.com/p/6215e5d24553
+http://tengine.taobao.org/book/chapter_02.html#id12
